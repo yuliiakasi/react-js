@@ -1,0 +1,10 @@
+body {
+    display: flex;
+    justify-content: center;
+    background-color: rgba(170, 211, 168, 0.68);
+}
+
+li {
+    font-size: 18px;
+    margin-top: 10px;
+}
