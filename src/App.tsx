@@ -1,22 +1,10 @@
 import './App.css'
-const coursesTitleArray:string[] = [
-    'JavaScript Complex',
-    'Java Complex',
-    'Python Complex',
-    'QA Complex',
-    'Fullstack',
-    'Frontend'
-];
-
+import {CoursesComponents} from "./components/courses-component/CoursesComponents.tsx";
 
 function App() {
   return (
       <>
-          <ul>
-              {
-              coursesTitleArray.map((value, index) => <li key = {index}>{value}</li>)
-              }
-          </ul>
+          <CoursesComponents/>
       </>
 
   );
