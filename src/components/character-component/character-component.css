@@ -1,0 +1,11 @@
+.character-info {
+    color: #737171;
+    font-family: 'Josefin Sans', sans-serif;
+    font-size: 15px;
+}
+
+.image {
+    display: block;
+    width: 100px;
+    height: 100px;
+}
