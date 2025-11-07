@@ -1,0 +1,25 @@
+.post {
+    background-color: #f7f4fa; /* нежно-лавандовый фон */
+    border: 1px solid #e2d8f5;
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(160, 130, 200, 0.15);
+}
+
+.post h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.2rem;
+    color: #4a306d; /* тёмно-лавандовый заголовок */
+    text-transform: capitalize;
+}
+
+.post p {
+    margin: 0;
+    color: #5a4b7a;
+    line-height: 1.5;
+}
