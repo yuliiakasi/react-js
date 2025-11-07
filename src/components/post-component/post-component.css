@@ -1,0 +1,46 @@
+.comment {
+    background-color: #f9f7fb;
+    border: 1px solid #e1d9f7;
+    border-radius: 12px;
+    padding: 1rem 1.3rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 6px rgba(120, 90, 160, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.comment:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(120, 90, 160, 0.12);
+}
+
+.comment h3 {
+    margin: 0 0 0.5rem;
+    color: #4a2c82;
+    font-size: 1.1rem;
+    text-transform: capitalize;
+}
+
+.comment p {
+    margin: 0.3rem 0;
+    line-height: 1.5;
+    color: #4f4572;
+}
+
+.comment div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #e2d9f5;
+    margin-top: 0.8rem;
+    padding-top: 0.5rem;
+    font-size: 0.9rem;
+    color: #6a5e8b;
+}
+
+.comment div p:first-child {
+    font-style: italic;
+}
+
+.comment div p:last-child {
+    color: #8a7bb5;
+}
