@@ -1,0 +1,29 @@
+.task {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 1rem;
+    margin: 0.5rem 0;
+    background-color: #fafafa;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.task:hover {
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+.task h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.task p {
+    margin: 0;
+    color: #555;
+}
+
+
+.task h3::first-letter {
+    text-transform: uppercase;
+}
